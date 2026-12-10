@@ -1,4 +1,4 @@
-# Hi, I'm Vicky Raj 👋
+# Hi, I'm Vicky Kumar 👋
 
 **AI & Business Development Associate · Ex-AI Intern · B.Tech CSE '27 @ Bennett University**
 
